@@ -1,0 +1,67 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطعم العماد رويال</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#151515;color:#fff;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 15px;background:#222}
+h1{color:#d8b16c;margin:8px}
+header p{color:#ddd}
+nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:15px}
+nav a{color:#e5c27e;text-decoration:none;border:1px solid #a98243;padding:10px 15px;border-radius:20px}
+h2{text-align:center;color:#e5c27e;margin-top:30px}
+.container{max-width:950px;margin:auto;padding:15px}
+.card{background:#262626;border-radius:14px;padding:18px;margin:12px 0;display:flex;justify-content:space-between;align-items:center}
+.card h3{margin:0 0 8px}
+.price{color:#e5c27e;font-weight:bold;white-space:nowrap}
+footer{text-align:center;padding:25px;color:#bbb}
+</style>
+</head>
+<body>
+<header>
+<h1>مطعم العماد رويال</h1>
+<h3>AL-EMAD ROYAL</h3>
+<p>أهلاً وسهلاً بكم | نكهة تستحق التجربة</p>
+</header>
+
+<nav>
+<a href="#meals">الوجبات</a>
+<a href="#grills">المشويات</a>
+<a href="#drinks">المشروبات</a>
+</nav>
+
+<div class="container">
+<h2 id="meals">🍽️ الوجبات</h2>
+<div class="card">
+<div><h3>اسم الوجبة الأولى</h3><small>وصف الوجبة</small></div>
+<span class="price">السعر</span>
+</div>
+<div class="card">
+<div><h3>اسم الوجبة الثانية</h3><small>وصف الوجبة</small></div>
+<span class="price">السعر</span>
+</div>
+
+<h2 id="grills">🔥 المشويات</h2>
+<div class="card">
+<div><h3>اسم المشويات</h3><small>وصف الطبق</small></div>
+<span class="price">السعر</span>
+</div>
+
+<h2 id="drinks">🥤 المشروبات</h2>
+<div class="card">
+<div><h3>اسم المشروب</h3><small>مشروب طازج</small></div>
+<span class="price">السعر</span>
+</div>
+</div>
+
+<footer>
+مطعم العماد رويال<br>
+نسعد بزيارتكم دائماً ❤️
+</footer>
+</body>
+</html>
